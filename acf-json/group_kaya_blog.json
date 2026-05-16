@@ -1,0 +1,33 @@
+{
+  "key": "group_kaya_blog_page",
+  "title": "Blog Page Fields",
+  "fields": [
+    {
+      "key": "field_blog_hero_title",
+      "label": "Page Title",
+      "name": "page_hero_title",
+      "type": "text",
+      "default_value": "Blog"
+    },
+    {
+      "key": "field_blog_hero_subtitle",
+      "label": "Page Subtitle",
+      "name": "page_hero_subtitle",
+      "type": "text",
+      "default_value": "Wellness, healing & mindful living"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "page_template",
+        "operator": "==",
+        "value": "page-templates/page-blog.php"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "active": true
+}

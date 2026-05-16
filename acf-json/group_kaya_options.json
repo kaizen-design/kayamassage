@@ -1,0 +1,90 @@
+{
+  "key": "group_kaya_options",
+  "title": "Site Settings",
+  "fields": [
+    {
+      "key": "field_kaya_phone",
+      "label": "Phone Number",
+      "name": "phone",
+      "type": "text",
+      "instructions": "Displayed in nav, footer, and contact page. Format: (857) 347-1454",
+      "required": 1,
+      "default_value": "(857) 347-1454",
+      "placeholder": "(000) 000-0000"
+    },
+    {
+      "key": "field_kaya_email",
+      "label": "Email Address",
+      "name": "email",
+      "type": "email",
+      "instructions": "Contact email displayed in footer and contact page.",
+      "required": 1,
+      "default_value": "alex@kayamassage.com"
+    },
+    {
+      "key": "field_kaya_address",
+      "label": "Business Address",
+      "name": "address",
+      "type": "textarea",
+      "instructions": "Full address shown in footer and contact page.",
+      "required": 1,
+      "default_value": "1315 Matthews-Mint Hill Rd, Suit B, Matthews 28105",
+      "rows": 3
+    },
+    {
+      "key": "field_kaya_scheduler_name",
+      "label": "Scheduling Manager Name",
+      "name": "scheduler_name",
+      "type": "text",
+      "instructions": "Shown next to the phone number, e.g. \"Scheduling Manager Volha\".",
+      "default_value": "Scheduling Manager Volha"
+    },
+    {
+      "key": "field_kaya_instagram_url",
+      "label": "Instagram URL",
+      "name": "instagram_url",
+      "type": "url",
+      "instructions": "Full Instagram profile URL.",
+      "default_value": "https://www.instagram.com/firelight_alex/"
+    },
+    {
+      "key": "field_kaya_acuity_embed_url",
+      "label": "Acuity Scheduling Embed URL",
+      "name": "acuity_embed_url",
+      "type": "url",
+      "instructions": "Paste the Acuity embed URL here to replace the static booking widget mockup with a live iframe. Leave blank to show the static list.",
+      "placeholder": "https://app.acuityscheduling.com/schedule.php?owner=..."
+    },
+    {
+      "key": "field_kaya_site_logo",
+      "label": "Nav Logo Image",
+      "name": "site_logo",
+      "type": "image",
+      "instructions": "Logo shown in the navigation bar. If blank, site name text is used.",
+      "return_format": "array",
+      "preview_size": "medium"
+    },
+    {
+      "key": "field_kaya_footer_logo",
+      "label": "Footer Logo Image",
+      "name": "footer_logo",
+      "type": "image",
+      "instructions": "Larger logo shown in the footer centre column. Displayed at 273px wide.",
+      "return_format": "array",
+      "preview_size": "medium"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "kaya-settings"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "active": true
+}

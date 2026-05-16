@@ -1,0 +1,217 @@
+{
+    "key": "group_kaya_about",
+    "title": "About Page Fields",
+    "fields": [
+        {
+            "key": "field_about_hero_title",
+            "label": "Page Title",
+            "name": "page_hero_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Our Essence",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_about_lead",
+            "label": "Lead Paragraph",
+            "name": "about_lead",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Large opening paragraph displayed in a bigger font.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 4,
+            "default_value": "At Kaya Massage Therapy, healing goes far beyond physical touch — it's a whole-body, soul-centered approach rooted in the deep understanding that every body carries a story. We honor that story.",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_about_body",
+            "label": "Body Content",
+            "name": "about_body",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Main about text. Leave blank to use the hardcoded default paragraphs.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_about_modalities_heading",
+            "label": "Modalities List Heading",
+            "name": "about_modalities_heading",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Our Signature Modalities Include:",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_about_modalities",
+            "label": "Modalities",
+            "name": "about_modalities",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Each row renders as a bullet list item. Leave empty to use defaults.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": 0,
+            "layout": "table",
+            "button_label": "Add Modality",
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_modality_title",
+                    "label": "Name",
+                    "name": "modality_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_about_modalities"
+                },
+                {
+                    "key": "field_modality_desc",
+                    "label": "Description",
+                    "name": "modality_desc",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Short phrase after the dash.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_about_modalities"
+                }
+            ]
+        },
+        {
+            "key": "field_about_closing",
+            "label": "Closing Paragraph",
+            "name": "about_closing",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_about_image",
+            "label": "Portrait Photo",
+            "name": "about_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Sticky right-column portrait image.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates\/page-about.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1778934077
+}

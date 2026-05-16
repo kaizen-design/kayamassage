@@ -1,0 +1,47 @@
+{
+    "key": "group_kaya_service_cpt",
+    "title": "Service Fields",
+    "fields": [
+        {
+            "key": "field_service_short_description",
+            "label": "Short Description",
+            "name": "service_short_description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Used in the 3-column therapy card on the homepage. Keep to 2–3 sentences.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "kaya_service"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1778933445
+}
